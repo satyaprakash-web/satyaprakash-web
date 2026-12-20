@@ -2,12 +2,18 @@
 <h1>Satya Prakash Tiwari</h1>
 <br /> 
                     
-⭐ React.js | Node.js | NestJS | PostgreSQL | MongoDB  
+⭐ Node.js · NestJS · PostgreSQL · Python · LangGraph · RAG · AWS · React.js
 🚀 Full Stack Developer | 2.5+ Years Experience  
 🌐 My Portfolio: <a href="https://satya-fullstack-dev.netlify.app/" target="_blank">View Portfolio</a> <br/>
 
 <p align="left">
-Full Stack Developer with 2.5+ years of experience building scalable and high-performance web applications using React.js, Node.js, NestJS, PostgreSQL, MongoDB, and JavaScript. Strong foundation in C++, Data Structures, and Algorithms with hands-on experience in frontend, backend, APIs, databases, and third-party integrations. Passionate about creating clean, efficient, and user-focused solutions that solve real-world problems.
+Senior Software Engineer with 3 years of experience building scalable, high-performance FinTech and GenAI applications using Node.js, NestJS, PostgreSQL, MongoDB, Python and AWS, with React.js on the frontend.
+
+I work on a digital lending platform serving 30K-40K+ daily users and supporting INR 100 Cr+ in monthly loan disbursals. I have built 80+ APIs and integrations (Bank/Bureau BRE, CKYC, VKYC, payment gateways) and cut response times by about 25% through PostgreSQL, DB function and Lambda optimization.
+
+I have also built agentic AI and RAG workflows using LangChain, LangGraph, GPT-4o and Gemini, with LLM evaluation and guardrails.
+
+With a strong foundation in C++, Data Structures and Algorithms, I enjoy writing clean, efficient code and solving real-world problems.
 </p>
 
 💡 Top 10% on LeetCode | 5⭐ C++ on HackerRank <br/>
