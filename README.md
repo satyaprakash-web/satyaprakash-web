@@ -3,7 +3,7 @@
 <br /> 
                     
 ⭐ React.js | Node.js | NestJS | PostgreSQL | MongoDB  
-🚀 Full Stack Developer | 2+ Years Experience  
+🚀 Full Stack Developer | 2.5+ Years Experience  
 🌐 My Portfolio: <a href="https://satya-fullstack-dev.netlify.app/" target="_blank">View Portfolio</a> <br/>
 
 <p align="left">
