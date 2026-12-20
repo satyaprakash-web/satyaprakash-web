@@ -7,7 +7,7 @@
 🌐 My Portfolio: <a href="https://satya-fullstack-dev.netlify.app/" target="_blank">View Portfolio</a> <br/>
 
 <p align="left">
-Full Stack Developer with 2+ years of experience building scalable and high-performance web applications using React.js, Node.js, NestJS, PostgreSQL, MongoDB, and JavaScript. Strong foundation in C++, Data Structures, and Algorithms with hands-on experience in frontend, backend, APIs, databases, and third-party integrations. Passionate about creating clean, efficient, and user-focused solutions that solve real-world problems.
+Full Stack Developer with 2.5+ years of experience building scalable and high-performance web applications using React.js, Node.js, NestJS, PostgreSQL, MongoDB, and JavaScript. Strong foundation in C++, Data Structures, and Algorithms with hands-on experience in frontend, backend, APIs, databases, and third-party integrations. Passionate about creating clean, efficient, and user-focused solutions that solve real-world problems.
 </p>
 
 💡 Top 10% on LeetCode | 5⭐ C++ on HackerRank <br/>
@@ -90,8 +90,4 @@ Full Stack Developer with 2+ years of experience building scalable and high-perf
   <tr>
     <td>Code studio - https://www.codingninjas.com/studio/profile/Satyaprakash</td>
   </tr>
-</table>
-
-
-
-                
+</table>         
